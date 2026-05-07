@@ -1,0 +1,9 @@
+{
+	"name": "SSH Codespaces",
+	"image": "mcr.microsoft.com/vscode/devcontainers/base:alpine",
+	"features": {
+		"ghcr.io/devcontainers/features/sshd:1": {
+			"version": "latest"
+		}
+	}
+}
